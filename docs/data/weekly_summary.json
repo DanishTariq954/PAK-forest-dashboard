@@ -73,7 +73,13 @@
       "alert_acres": 0.0,
       "baseline_images": 3290,
       "current_images": 338
+    },
+    {
+      "week_of": "2026-11-16",
+      "alert_acres": 0.0,
+      "baseline_images": 3213,
+      "current_images": 347
     }
   ],
-  "last_updated": "2026-11-16"
+  "last_updated": "2026-11-23"
 }
